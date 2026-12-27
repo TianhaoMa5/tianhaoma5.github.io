@@ -17,7 +17,7 @@
     talks: ['受邀报告', '招待講演'],
     services: ['学术服务', '学術活動'],
     languages: ['语言', '言語'],
-    languageEnglish: ['英语：TOEFL 5/6', '英語：TOEFL 5/6'],
+    languageEnglish: ['英语：托福 5 分（新版满分 6 分，CEFR C1）', '英語：TOEFL iBT 5点（新スコア・6点満点、CEFR C1）'],
     languageChinese: ['中文：母语', '中国語：母語'],
     venueSydney: ['澳大利亚悉尼', 'オーストラリア・シドニー'],
     venueAtlanta: ['美国亚特兰大', 'アメリカ・アトランタ'],
