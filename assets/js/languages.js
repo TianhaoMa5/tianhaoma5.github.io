@@ -16,6 +16,9 @@
     education: ['教育经历', '学歴'],
     talks: ['受邀报告', '招待講演'],
     services: ['学术服务', '学術活動'],
+    languages: ['语言', '言語'],
+    languageEnglish: ['英语：TOEFL 5/6', '英語：TOEFL 5/6'],
+    languageChinese: ['中文：母语', '中国語：母語'],
     venueSydney: ['澳大利亚悉尼', 'オーストラリア・シドニー'],
     venueAtlanta: ['美国亚特兰大', 'アメリカ・アトランタ'],
     venueParis: ['法国巴黎', 'フランス・パリ'],
@@ -125,7 +128,8 @@
     'about-me': 'about', publications: 'publications', 'reliable-llm': 'reliable',
     'weak-supervision-statistical-ml': 'weak', 'learning-from-label-proportions': 'llp',
     'partial-multi-label-learning': 'pml', 'honors-and-awards': 'honors',
-    educations: 'education', 'invited-talks': 'talks', 'academic-services': 'services'
+    educations: 'education', 'invited-talks': 'talks', 'academic-services': 'services',
+    languages: 'languages'
   };
   Object.keys(headings).forEach(function (id) { bindSelector('h1#' + id + ', h2#' + id + ', h3#' + id, headings[id]); });
   document.querySelectorAll('#site-nav a').forEach(function (link) {
